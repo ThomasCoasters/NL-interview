@@ -1,0 +1,91 @@
+html,
+body {
+  background: #111;
+  height: 100%;
+  margin: 0;
+  width: 100%;
+}
+
+body {
+  overflow: hidden;
+}
+
+.map-page {
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+}
+
+.map {
+  height: 100%;
+  position: relative;
+  width: 100%;
+}
+
+.map-image {
+  display: block;
+  height: 100%;
+  object-fit: fill;
+  width: 100%;
+}
+
+.map-marker {
+  align-items: center;
+  background: #d93025;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px #0009;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: 0.9rem;
+  height: 2.5rem;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 2.5rem;
+}
+
+.map-marker:hover,
+.map-marker:focus-visible {
+  background: #a51f17;
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+#video-dialog {
+  background: #171717;
+  border: 1px solid #555;
+  border-radius: 0.5rem;
+  color: #fff;
+  max-width: 720px;
+  padding: 1rem;
+  width: calc(100%);
+}
+
+#video-dialog::backdrop {
+  background: #000b;
+}
+
+.dialog-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.dialog-header h1 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+#video-error {
+  color: #ffb4ab;
+}
+
+#map-video {
+  background: #000;
+  display: block;
+  max-height: 75vh;
+  width: 100%;
+}

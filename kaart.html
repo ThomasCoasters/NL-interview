@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nederlands Interview - Thomas - Kaart</title>
+  <link rel="stylesheet" href="kaart.css">
+  <script src="kaart.js" defer></script>
+</head>
+<body>
+  <main class="map-page">
+    <div class="map">
+      <img class="map-image" src="resources/map.png" alt="Map">
+      <button
+        class="map-marker"
+        type="button"
+        style="left: 20%; top: 90%;"
+        data-video="resources/v1_1.mp4"
+        aria-label=""
+        title=""
+      >
+        <span aria-hidden="true">▶</span>
+    </button>
+      <button
+        class="map-marker"
+        type="button"
+        style="left: 52%; top: 67%;"
+        data-video="resources/v1_2.mp4"
+        aria-label=""
+        title=""
+      >
+        <span aria-hidden="true">▶</span>
+    </button>
+      <button
+        class="map-marker"
+        type="button"
+        style="left: 60%; top: 50%;"
+        data-video="resources/v2_1.mp4"
+        aria-label=""
+        title=""
+      >
+        <span aria-hidden="true">▶</span>
+    </button>
+      <button
+        class="map-marker"
+        type="button"
+        style="left: 55%; top: 66%;"
+        data-video="resources/v2_2.mp4"
+        aria-label=""
+        title=""
+      >
+        <span aria-hidden="true">▶</span>
+    </button>
+    <button
+        class="map-marker"
+        type="button"
+        style="left: 57.5%; top: 57%;"
+        data-video="resources/v2_3.mp4"
+        aria-label=""
+        title=""
+      >
+        <span aria-hidden="true">▶</span>
+    </button>
+    <button
+        class="map-marker"
+        type="button"
+        style="left: 61%; top: 21%;"
+        data-video="resources/v3_1.mp4"
+        aria-label=""
+        title=""
+    >
+        <span aria-hidden="true">▶</span>
+    </button>
+    <button
+        class="map-marker"
+        type="button"
+        style="left: 80%; top: 20%;"
+        data-video="resources/v4_1.mp4"
+        aria-label=""
+        title=""
+    >
+        <span aria-hidden="true">▶</span>
+    </button>
+    </div>
+  </main>
+
+  <dialog id="video-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <button id="close-video" type="button">Sluiten</button>
+    </div>
+    <p id="video-error" role="status" aria-live="polite"></p>
+    <video id="map-video" controls playsinline></video>
+  </dialog>
+</body>
+</html>
